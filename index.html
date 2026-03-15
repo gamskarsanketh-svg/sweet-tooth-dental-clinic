@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Tooth Dental Clinic | Top Dentist in Whitefield, Bengaluru</title>
+    <meta name="description" content="Trusted dental care in Whitefield. Sweet Tooth Dental Clinic offers painless treatments, experienced dentists, and a patient-first approach. Book today!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-tooth text-teal"></i>
+                <span class="logo-text">Sweet Tooth</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#quick-appointment">Book Appointment</a>
+                <a href="#location">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:+918867488731" class="btn btn-outline nav-btn"><i class="fa-solid fa-phone"></i> Call Now</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#reviews" class="mobile-link">Reviews</a>
+            <a href="#quick-appointment" class="mobile-link">Book Appointment</a>
+            <a href="#location" class="mobile-link">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="bg-shapes"></div>
+            <div class="container hero-container">
+                <div class="hero-content animate-on-scroll">
+                    <span class="hero-badge">Welcome to Sweet Tooth</span>
+                    <h1 class="hero-title">Healthy Smiles <br><span class="text-hero-gradient">Start Here</span></h1>
+                    <p class="hero-subtitle">Trusted dental care in Whitefield with painless treatments, experienced dentists, and personalized care.</p>
+                    <div class="hero-btns">
+                        <a href="#quick-appointment" class="btn btn-primary btn-glow btn-lg"><i class="fa-solid fa-circle-check"></i> Book Appointment</a>
+                        <a href="tel:+918867488731" class="btn btn-secondary btn-lg"><i class="fa-solid fa-phone"></i> Call Now</a>
+                    </div>
+                </div>
+                <div class="hero-visual animate-on-scroll fade-in-right">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/hero-tooth.png" alt="Animated Tooth" class="floating-tooth">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Section -->
+        <section id="trust" class="trust-banner">
+            <div class="marquee-wrapper">
+                <div class="marquee-content">
+                    <div class="trust-item"><i class="fa-solid fa-star text-coral"></i> 5.0 Google Rating</div>
+                    <div class="trust-item"><i class="fa-solid fa-face-smile text-sky"></i> 150+ Happy Patients</div>
+                    <div class="trust-item"><i class="fa-solid fa-feather text-teal"></i> Painless Treatments</div>
+                    <div class="trust-item"><i class="fa-solid fa-hospital text-mint"></i> Modern Dental Care</div>
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="trust-item"><i class="fa-solid fa-star text-coral"></i> 5.0 Google Rating</div>
+                    <div class="trust-item"><i class="fa-solid fa-face-smile text-sky"></i> 150+ Happy Patients</div>
+                    <div class="trust-item"><i class="fa-solid fa-feather text-teal"></i> Painless Treatments</div>
+                    <div class="trust-item"><i class="fa-solid fa-hospital text-mint"></i> Modern Dental Care</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Appointment Form Section -->
+        <section id="quick-appointment" class="section quick-appointment bg-light-gradient">
+            <div class="container container-sm quick-form-container animate-on-scroll">
+                <div class="section-header text-center" style="margin-bottom: 30px;">
+                    <h2 class="section-title" style="margin-bottom: 0;">Book Your Dental Appointment in 30 Seconds</h2>
+                </div>
+                <div class="quick-form-wrapper glassmorphism mx-auto">
+                    <form id="quick-booking-form" class="booking-form horizontal-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="q-name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="q-phone" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select id="q-treatment" required>
+                                    <option value="" disabled selected>Treatment Needed</option>
+                                    <option value="Consultation">General Consultation</option>
+                                    <option value="Root Canal">Root Canal</option>
+                                    <option value="Teeth Cleaning">Teeth Cleaning</option>
+                                    <option value="Extraction">Tooth Extraction</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" id="q-date" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="q-message" rows="2" placeholder="Any message?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-glow">Book Appointment</button>
+                        <div class="form-success quick-success" id="quick-form-success">Thank you! Our clinic will call you shortly to confirm your appointment.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container about-container">
+                <div class="about-image animate-on-scroll fade-in-left">
+                    <div class="image-card">
+                        <img src="assets/clinic-interior.png" alt="Sweet Tooth Clinic Interior" class="clinic-img">
+                        <div class="experience-badge floating-element">
+                            <span class="exp-number">10+</span>
+                            <span class="exp-text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content animate-on-scroll fade-in-right">
+                    <h4 class="section-subtitle">About Our Clinic</h4>
+                    <h2 class="section-title">Premium Dental Care Tailored To You</h2>
+                    <p class="section-desc">Sweet Tooth Dental Clinic provides high-quality dental care in Whitefield with a patient-first approach. Our clinic focuses on painless treatments, accurate diagnosis, and transparent treatment plans to ensure the best dental experience for every patient.</p>
+                    <ul class="about-features">
+                        <li><i class="fa-solid fa-user-doctor text-sky"></i> Experienced dentists</li>
+                        <li><i class="fa-solid fa-microscope text-teal"></i> Modern equipment</li>
+                        <li><i class="fa-solid fa-spray-can-sparkles text-mint"></i> Hygienic environment</li>
+                        <li><i class="fa-solid fa-hand-holding-dollar text-coral"></i> Affordable treatments</li>
+                        <li><i class="fa-solid fa-face-smile text-lavender"></i> Friendly patient care</li>
+                    </ul>
+                    <a href="#quick-appointment" class="btn btn-primary mt-4">Consult A Dentist</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services bg-light-blue">
+            <div class="container">
+                <div class="section-header text-center animate-on-scroll">
+                    <h4 class="section-subtitle">Our Services</h4>
+                    <h2 class="section-title">Comprehensive Dental Treatments</h2>
+                    <p class="section-desc">From routine checkups to advanced smile makeovers, our modern clinic is equipped to handle all your dental needs.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card animate-on-scroll delay-1">
+                        <div class="service-icon"><i class="fa-solid fa-tooth text-teal"></i></div>
+                        <h3>Root Canal Treatment</h3>
+                        <p>Painless root canal procedures to save infected or severely decayed teeth with modern techniques.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-2">
+                        <div class="service-icon"><i class="fa-solid fa-scissors text-coral"></i></div>
+                        <h3>Tooth Extraction</h3>
+                        <p>Quick, gentle, and safe tooth extractions performed with utmost care and minimal discomfort.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-3">
+                        <div class="service-icon"><i class="fa-solid fa-hands-bubbles text-sky"></i></div>
+                        <h3>Teeth Cleaning & Scaling</h3>
+                        <p>Professional plaque and tartar removal to keep your gums healthy and your breath fresh.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-1">
+                        <div class="service-icon"><i class="fa-solid fa-fill-drip text-mint"></i></div>
+                        <h3>Dental Fillings</h3>
+                        <p>Tooth-colored composite fillings to restore cavities and prevent further decay.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-2">
+                        <div class="service-icon"><i class="fa-solid fa-skull text-lavender"></i></div>
+                        <h3>Wisdom Tooth Removal</h3>
+                        <p>Specialized surgical extraction of impacted wisdom teeth for immediate pain relief.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-3">
+                        <div class="service-icon"><i class="fa-solid fa-child text-teal"></i></div>
+                        <h3>Kids Dentistry</h3>
+                        <p>Gentle and friendly pediatric dental care to build strong oral habits for children.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-1">
+                        <div class="service-icon"><i class="fa-solid fa-crown text-sky"></i></div>
+                        <h3>Dental Crowns & Caps</h3>
+                        <p>Durable, natural-looking crowns to protect and restore damaged or weakened teeth.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-2">
+                        <div class="service-icon"><i class="fa-regular fa-face-smile-beam text-coral"></i></div>
+                        <h3>Smile Makeover</h3>
+                        <p>Transform your smile with veneers, teeth whitening, and cosmetic adjustments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatment Process Section -->
+        <section id="process" class="section process text-center">
+            <div class="container animate-on-scroll">
+                <h4 class="section-subtitle">How It Works</h4>
+                <h2 class="section-title">Your Dental Visit in 4 Simple Steps</h2>
+                <div class="process-grid">
+                    <div class="process-step animate-on-scroll delay-1">
+                        <div class="process-icon bg-sky-light text-sky"><i class="fa-regular fa-calendar-check"></i></div>
+                        <h3>Step 1<br>Book Appointment</h3>
+                        <p>Schedule your visit easily using the online form, WhatsApp, or phone call.</p>
+                    </div>
+                    <div class="process-step animate-on-scroll delay-2">
+                        <div class="process-icon bg-coral-light text-coral"><i class="fa-solid fa-stethoscope"></i></div>
+                        <h3>Step 2<br>Consultation & Diagnosis</h3>
+                        <p>The dentist carefully examines your teeth and explains the problem and treatment options.</p>
+                    </div>
+                    <div class="process-step animate-on-scroll delay-3">
+                        <div class="process-icon bg-mint-light text-mint"><i class="fa-solid fa-tooth"></i></div>
+                        <h3>Step 3<br>Gentle Treatment</h3>
+                        <p>Modern equipment and painless techniques ensure a comfortable treatment experience.</p>
+                    </div>
+                    <div class="process-step animate-on-scroll delay-1">
+                        <div class="process-icon bg-teal-light text-teal"><i class="fa-regular fa-face-smile"></i></div>
+                        <h3>Step 4<br>Healthy Smile</h3>
+                        <p>Leave the clinic with improved dental health and a confident smile.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-us" class="section why-us">
+            <div class="container">
+                <div class="section-header text-center animate-on-scroll">
+                    <h4 class="section-subtitle">Why Sweet Tooth</h4>
+                    <h2 class="section-title">The Best Choice For Your Smile</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-item animate-on-scroll delay-1">
+                        <div class="why-icon-bg bg-teal-light"><i class="fa-solid fa-feather text-teal"></i></div>
+                        <h4>Painless Procedures</h4>
+                        <p>We prioritize your comfort using anesthetics and gentle techniques.</p>
+                    </div>
+                    <div class="why-item animate-on-scroll delay-2">
+                        <div class="why-icon-bg bg-sky-light"><i class="fa-solid fa-user-md text-sky"></i></div>
+                        <h4>Experienced Dentists</h4>
+                        <p>Highly qualified doctors ensuring the best clinical outcomes.</p>
+                    </div>
+                    <div class="why-item animate-on-scroll delay-3">
+                        <div class="why-icon-bg bg-lavender-light"><i class="fa-solid fa-hand-holding-heart text-lavender"></i></div>
+                        <h4>Patient Friendly Care</h4>
+                        <p>Empathetic staff dedicated to making your visit stress-free.</p>
+                    </div>
+                    <div class="why-item animate-on-scroll delay-1">
+                        <div class="why-icon-bg bg-coral-light"><i class="fa-solid fa-tags text-coral"></i></div>
+                        <h4>Affordable Treatments</h4>
+                        <p>Cost-effective care with no hidden charges.</p>
+                    </div>
+                    <div class="why-item animate-on-scroll delay-2">
+                        <div class="why-icon-bg bg-sky-light"><i class="fa-solid fa-file-invoice text-sky"></i></div>
+                        <h4>Transparent Treatment Plans</h4>
+                        <p>Clear explanations of your diagnosis and the treatment plan.</p>
+                    </div>
+                    <div class="why-item animate-on-scroll delay-3">
+                        <div class="why-icon-bg bg-mint-light"><i class="fa-solid fa-pump-medical text-mint"></i></div>
+                        <h4>Hygienic Clinic Environment</h4>
+                        <p>Stringent sterilization protocols for your safety.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="section reviews bg-light-gradient">
+            <div class="container">
+                <div class="section-header text-center animate-on-scroll">
+                    <h4 class="section-subtitle">Testimonials</h4>
+                    <h2 class="section-title">What Our Patients Say</h2>
+                </div>
+                <div class="reviews-slider animate-on-scroll">
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"The doctor explained every step clearly and the treatment was painless."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">S</div>
+                            <div class="reviewer-info">
+                                <h5>Sanketh Reddy</h5>
+                                <span>Local Guide</span>
+                            </div>
+                            <i class="fa-brands fa-google text-blue-muted"></i>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Very friendly dentist and smooth experience. Highly recommended."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">P</div>
+                            <div class="reviewer-info">
+                                <h5>Priya Sharma</h5>
+                                <span>Verified Patient</span>
+                            </div>
+                            <i class="fa-brands fa-google text-blue-muted"></i>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Best dental clinic in Whitefield with caring doctors."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">A</div>
+                            <div class="reviewer-info">
+                                <h5>Rahul K.</h5>
+                                <span>Verified Patient</span>
+                            </div>
+                            <i class="fa-brands fa-google text-blue-muted"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Dental Tips / Blog Section -->
+        <section id="blog" class="section blog">
+            <div class="container">
+                <div class="section-header text-center animate-on-scroll">
+                    <h4 class="section-subtitle">Articles & Resources</h4>
+                    <h2 class="section-title">Dental Care Tips & Oral Health Guide</h2>
+                </div>
+                <div class="blog-grid">
+                    <div class="blog-card animate-on-scroll delay-1">
+                        <div class="blog-content">
+                            <h3>5 Signs You May Need a Root Canal</h3>
+                            <p>Common symptoms that indicate a deeper tooth infection.</p>
+                            <button type="button" class="blog-btn read-more-btn">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                            <div class="article-expandable">
+                                <div class="article-expandable-inner">
+                                    Persistent tooth pain, sensitivity to hot or cold, swollen gums, tooth discoloration, and pain while chewing may indicate a deeper infection inside the tooth. A root canal removes the infected pulp and saves the natural tooth. Modern root canal treatments are painless and highly effective.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card animate-on-scroll delay-2">
+                        <div class="blog-content">
+                            <h3>How to Prevent Tooth Decay</h3>
+                            <p>Daily oral hygiene tips to maintain strong teeth.</p>
+                            <button type="button" class="blog-btn read-more-btn">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                            <div class="article-expandable">
+                                <div class="article-expandable-inner">
+                                    Brush twice daily using fluoride toothpaste, floss regularly, limit sugary foods and drinks, rinse your mouth after meals, and visit a dentist every six months for checkups and professional cleaning.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card animate-on-scroll delay-3">
+                        <div class="blog-content">
+                            <h3>When Should Kids Visit a Dentist?</h3>
+                            <p>Guidelines for parents to maintain children's dental health.</p>
+                            <button type="button" class="blog-btn read-more-btn">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                            <div class="article-expandable">
+                                <div class="article-expandable-inner">
+                                    Children should visit a dentist when their first tooth appears or before their first birthday. Early dental visits help monitor tooth development and prevent cavities in young children.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card animate-on-scroll delay-1">
+                        <div class="blog-content">
+                            <h3>How Often Should You Get Teeth Cleaning?</h3>
+                            <p>Importance of regular dental checkups and scaling.</p>
+                            <button type="button" class="blog-btn read-more-btn">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                            <div class="article-expandable">
+                                <div class="article-expandable-inner">
+                                    Professional teeth cleaning is recommended every six months to remove plaque and tartar buildup, prevent gum disease, and maintain good oral hygiene.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section faq bg-light-gradient">
+            <div class="container container-sm">
+                <div class="section-header text-center animate-on-scroll">
+                    <h4 class="section-subtitle">Got Questions?</h4>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-wrapper animate-on-scroll">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Is root canal treatment painful?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Modern root canal procedures are painless and performed using advanced techniques for patient comfort.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How long does teeth cleaning take?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Professional teeth cleaning usually takes around 30 to 45 minutes.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do I need an appointment before visiting the clinic?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, booking an appointment helps reduce waiting time and ensures better service.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How often should I visit a dentist?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>It is recommended to visit a dentist every six months for routine dental checkups.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can children get dental treatment here?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, the clinic provides dental care for both adults and children.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="location" class="section location bg-light-blue">
+            <div class="container">
+                <div class="section-header text-center animate-on-scroll">
+                    <h4 class="section-subtitle">Visit Us</h4>
+                    <h2 class="section-title">Our Clinic Location</h2>
+                </div>
+                <div class="location-container animate-on-scroll">
+                    <div class="map-wrapper glassmorphism">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15551.4878433365!2d77.72976856008688!3d12.964408139580646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11f35d0dfc83%3A0x30cfa512d80115f9!2sWhitefield%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="address-card glassmorphism">
+                        <div class="address-icon"><i class="fa-solid fa-location-dot text-coral"></i></div>
+                        <h3>Sweet Tooth Dental Clinic</h3>
+                        <p>Shop No.3, Buildwell Homes<br>Borewell Rd, Nallurhalli<br>Whitefield, Bengaluru<br>Karnataka 560066</p>
+                        <hr>
+                        <div class="contact-line">
+                            <i class="fa-solid fa-clock text-teal"></i>
+                            <span>Mon - Sun: 9:00 AM - 8:00 PM</span>
+                        </div>
+                        <div class="contact-line">
+                            <i class="fa-solid fa-phone text-sky"></i>
+                            <span>+91 8867488731</span>
+                        </div>
+                        <a href="https://maps.app.goo.gl/CjvcvawADfcEj5ck9" target="_blank" class="btn btn-outline mt-3">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-tooth text-teal"></i>
+                    <span class="logo-text text-white">Sweet Tooth</span>
+                </a>
+                <p class="footer-about">Providing premium, painless, and highly affordable dental care in the heart of Whitefield. Your smile is our priority.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <div class="footer-links">
+                    <a href="#about">About Us</a>
+                    <a href="#services">Our Services</a>
+                    <a href="#reviews">Google Reviews</a>
+                    <a href="#quick-appointment">Book Appointment</a>
+                    <a href="#location">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Our Services</h4>
+                <div class="footer-links">
+                    <a href="#services">Root Canal</a>
+                    <a href="#services">Teeth Cleaning</a>
+                    <a href="#services">Tooth Extraction</a>
+                    <a href="#services">Kids Dentistry</a>
+                    <a href="#services">Smile Makeover</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <div class="footer-contact">
+                    <p><i class="fa-solid fa-location-dot"></i> Shop No.3, Buildwell Homes, Borewell Rd, Whitefield, Bengaluru 560066</p>
+                    <p><i class="fa-solid fa-phone"></i> +91 8867488731</p>
+                    <p><i class="fa-solid fa-envelope"></i> hello@sweettooth.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Sweet Tooth Dental Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons (Sticky Desktop & Mobile) -->
+    <div class="floating-action-btns">
+        <a href="#quick-appointment" class="fab-btn fab-book" title="Book Appointment">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span class="fab-tooltip">Book Appointment</span>
+        </a>
+        <a href="https://wa.me/918867488731" class="fab-btn fab-whatsapp" target="_blank" title="WhatsApp Chat">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="fab-tooltip">WhatsApp</span>
+        </a>
+        <a href="tel:+918867488731" class="fab-btn fab-call" title="Call Now">
+            <i class="fa-solid fa-phone"></i>
+            <span class="fab-tooltip">Call Now</span>
+        </a>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
